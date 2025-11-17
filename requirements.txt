@@ -1,0 +1,4 @@
+pipecat-ai[cartesia,openai,silero,deepgram,websocket,runner]>=0.0.77
+twilio>=8.0.0
+pyngrok>=6.0.0
+python-dotenv>=1.0.0
